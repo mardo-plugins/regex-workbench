@@ -1,0 +1,12 @@
+{
+  "name": "mardo.regex-workbench",
+  "version": "0.9.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": {
+    "test": "node test/run.mjs && node test/property.test.mjs && node test/edge-cases.test.mjs && node test/workflow-parity.test.mjs",
+    "test:jsc": "JSC=/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc && \"$JSC\" --watchdog=5000 -m test/run.mjs && \"$JSC\" --watchdog=5000 -m test/property.test.mjs && \"$JSC\" --watchdog=5000 -m test/edge-cases.test.mjs && \"$JSC\" --watchdog=5000 -m test/workflow-parity.test.mjs"
+  }
+}

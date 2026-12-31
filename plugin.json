@@ -1,0 +1,17 @@
+{
+  "api": 1,
+  "id": "mardo.regex-workbench",
+  "name": "Regex Workbench",
+  "description": "Explain ECMAScript patterns, inspect capture ranges and replacements, and run Markdown regex examples offline.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown", "*.txt", "*.regex"],
+  "permissions": ["clipboard"],
+  "commands": [
+    {"id":"open","title":"Regex Workbench · Try a pattern"},
+    {"id":"lines","title":"Regex Workbench · Search note lines"},
+    {"id":"specs","title":"Regex Workbench · Run regex fences"}
+  ]
+}
